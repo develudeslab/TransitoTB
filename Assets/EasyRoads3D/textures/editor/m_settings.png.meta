@@ -2,11 +2,11 @@ fileFormatVersion: 2
 guid: b2f9adc22d0fa0647880b18b89bf0872
 AssetOrigin:
   serializedVersion: 1
-  productId: 469
-  packageName: EasyRoads3D Pro v3
-  packageVersion: v3.2.5f1
+  productId: 105045
+  packageName: EasyRoads3D Demo Project
+  packageVersion: 2.5f1
   assetPath: Assets/EasyRoads3D/textures/editor/m_settings.png
-  uploadId: 1022804
+  uploadId: 1041716
 TextureImporter:
   internalIDToNameTable:
   - first:

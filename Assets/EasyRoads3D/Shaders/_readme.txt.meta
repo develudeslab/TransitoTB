@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 50a69877f49943440bcf76ac1ee37ddc
+guid: d30fa2e7521335f448cf8481154dcc28
 TextScriptImporter:
   externalObjects: {}
   userData: 
@@ -7,8 +7,8 @@ TextScriptImporter:
   assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
-  productId: 469
-  packageName: EasyRoads3D Pro v3
-  packageVersion: v3.2.5f1
+  productId: 105045
+  packageName: EasyRoads3D Demo Project
+  packageVersion: 2.5f1
   assetPath: Assets/EasyRoads3D/Shaders/_readme.txt
-  uploadId: 1022804
+  uploadId: 1041716

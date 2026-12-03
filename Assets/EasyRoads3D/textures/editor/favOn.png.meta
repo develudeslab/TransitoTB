@@ -2,11 +2,11 @@ fileFormatVersion: 2
 guid: 41435a1c7bba43d4096e494c66152033
 AssetOrigin:
   serializedVersion: 1
-  productId: 469
-  packageName: EasyRoads3D Pro v3
-  packageVersion: v3.2.5f1
+  productId: 105045
+  packageName: EasyRoads3D Demo Project
+  packageVersion: 2.5f1
   assetPath: Assets/EasyRoads3D/textures/editor/favOn.png
-  uploadId: 1022804
+  uploadId: 1041716
 TextureImporter:
   internalIDToNameTable:
   - first:
